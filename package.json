@@ -1,0 +1,19 @@
+{
+  "name": "playwright-typescript-project",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Proyecto Playwright en TypeScript organizado por capas",
+  "scripts": {
+    "build": "tsc --noEmit",
+    "test": "playwright test",
+    "test:headed": "playwright test --headed",
+    "test:ui": "playwright test --ui",
+    "report": "playwright show-report"
+  },
+  "devDependencies": {
+    "@playwright/test": "latest",
+    "@types/node": "latest",
+    "dotenv": "^18.0.10",
+    "typescript": "latest"
+  }
+}
